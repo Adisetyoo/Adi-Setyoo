@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adi Setyo Widyanto | Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#F6F5F1',
+                        sage: '#6B8F71',
+                        charcoal: '#333333',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #F6F5F1;
+            color: #333333;
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .nav-blur {
+            backdrop-filter: blur(10px);
+            background-color: rgba(246, 245, 241, 0.85);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(107, 143, 113, 0.2);
+        }
+        .btn-primary {
+            background-color: #6B8F71;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #5a7a5f;
+            transform: scale(1.05);
+        }
+        .profile-blob {
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 py-4 nav-blur border-b border-sage/10" id="navbar">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+            <div class="text-xl font-bold text-sage tracking-tight">Adi Setyo.</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#home" class="hover:text-sage transition-colors">Home</a>
+                <a href="#about" class="hover:text-sage transition-colors">About</a>
+                <a href="#achievements" class="hover:text-sage transition-colors">Achievements</a>
+                <a href="#contact" class="hover:text-sage transition-colors">Contact</a>
+            </div>
+            <a href="#contact" class="md:hidden text-sage text-xl"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-28 pb-12 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-center md:text-left order-2 md:order-1">
+                <div class="inline-block px-4 py-1.5 mb-6 rounded-full bg-sage/10 text-sage text-sm font-semibold tracking-wider uppercase">
+                    Accounting Student @ Univ. Ciputra
+                </div>
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-charcoal mb-6 leading-tight">
+                    Adi Setyo <br class="hidden lg:block"> <span class="text-sage">Widyanto</span>
+                </h1>
+                <p class="text-lg text-charcoal/70 mb-10 max-w-xl font-light leading-relaxed">
+                    <span class="italic font-medium">"Smart Accounting for a Smarter Future."</span><br>
+                    Membangun strategi bisnis dan analisis keuangan yang cerdas untuk menghadapi tantangan masa depan.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center gap-4">
+                    <a href="#achievements" class="btn-primary text-white px-8 py-4 rounded-full font-medium w-full sm:w-auto shadow-lg text-center">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="px-8 py-4 rounded-full border border-sage/30 hover:bg-sage/10 transition-all font-medium w-full sm:w-auto text-center">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96">
+                    <!-- Decorative Background -->
+                    <div class="absolute inset-0 bg-sage/20 profile-blob animate-[pulse_8s_infinite]"></div>
+                    <!-- Profile Image -->
+                    <div class="absolute inset-4 overflow-hidden profile-blob shadow-2xl border-4 border-white">
+                        <!-- Pastikan file foto-profil.jpg ada di folder images/ -->
+                        <img src="images/foto-profil.jpg" alt="Adi Setyo Widyanto" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 bg-white/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="aspect-[4/5] bg-sage/20 rounded-3xl overflow-hidden relative z-10 shadow-xl border-8 border-white">
+                        <img src="images/foto-kampus.jpg" alt="Adi Setyo" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80'">
+                    </div>
+                    <!-- Decorative elements -->
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-sage/10 -z-0 rounded-full blur-2xl"></div>
+                    <div class="absolute -top-6 -left-6 w-24 h-24 bg-sage/10 -z-0 rounded-full blur-xl"></div>
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Passionate in Business & Accounting</h2>
+                    <p class="text-charcoal/80 leading-relaxed mb-4 text-justify">
+                        Saya adalah Mahasiswa Baru Jurusan Accounting Universitas Ciputra Surabaya. Saya memiliki pengalaman mendalam mengikuti berbagai kompetisi, mulai dari business plan, poster infografis, hingga olimpiade sains nasional bidang ekonomi di tingkat Kabupaten Tuban.
+                    </p>
+                    <p class="text-charcoal/80 leading-relaxed mb-8 text-justify">
+                        Saya berhasil meraih <strong>20+ piagam juara tingkat nasional</strong>. Saya sangat menyukai dinamika bekerja dalam tim, terbukti dengan berbagai gelar juara lomba bisnis yang saya raih bersama rekan-rekan. Saya selalu terbuka dan antusias menyambut pengalaman serta tantangan baru yang belum pernah saya rasakan sebelumnya.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-cream border border-sage/20">
+                            <i class="fa-solid fa-briefcase text-sage mb-2 text-xl"></i>
+                            <h4 class="font-semibold text-xs md:text-sm">Business Plan</h4>
+                        </div>
+                        <div class="p-4 rounded-xl bg-cream border border-sage/20">
+                            <i class="fa-solid fa-calculator text-sage mb-2 text-xl"></i>
+                            <h4 class="font-semibold text-xs md:text-sm">Accounting</h4>
+                        </div>
+                        <div class="p-4 rounded-xl bg-cream border border-sage/20">
+                            <i class="fa-solid fa-palette text-sage mb-2 text-xl"></i>
+                            <h4 class="font-semibold text-xs md:text-sm">Infographics Design</h4>
+                        </div>
+                        <div class="p-4 rounded-xl bg-cream border border-sage/20">
+                            <i class="fa-solid fa-users text-sage mb-2 text-xl"></i>
+                            <h4 class="font-semibold text-xs md:text-sm">Team Collaboration</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Milestones & Achievements</h2>
+            <div class="w-20 h-1 bg-sage mx-auto rounded-full mb-6"></div>
+            <p class="text-charcoal/70 max-w-2xl mx-auto">Beberapa pencapaian dari 20+ penghargaan nasional yang telah saya raih dalam perjalanan akademik dan kompetisi.</p>
+        </div>
+        
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Card 1 -->
+            <div class="bg-white p-8 rounded-2xl border border-sage/10 card-hover transition-all duration-300 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-sage/10 text-sage text-xs font-bold px-4 py-2 rounded-bl-xl">2025</div>
+                <div class="w-12 h-12 bg-sage/10 rounded-xl flex items-center justify-center text-sage mb-6">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Juara 1 Business Plan Competition</h3>
+                <p class="text-sm font-semibold text-sage mb-2">Vorment UI</p>
+                <p class="text-sm text-charcoal/70 leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-1"></i> Universitas Indonesia
+                </p>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="bg-white p-8 rounded-2xl border border-sage/10 card-hover transition-all duration-300 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-sage/10 text-sage text-xs font-bold px-4 py-2 rounded-bl-xl">2025</div>
+                <div class="w-12 h-12 bg-sage/10 rounded-xl flex items-center justify-center text-sage mb-6">
+                    <i class="fa-solid fa-medal"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Juara 2 Business Plan Competition</h3>
+                <p class="text-sm font-semibold text-sage mb-2">ISME UISI</p>
+                <p class="text-sm text-charcoal/70 leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-1"></i> Universitas Internasional Semen Indonesia
+                </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white p-8 rounded-2xl border border-sage/10 card-hover transition-all duration-300 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-sage/10 text-sage text-xs font-bold px-4 py-2 rounded-bl-xl">2025</div>
+                <div class="w-12 h-12 bg-sage/10 rounded-xl flex items-center justify-center text-sage mb-6">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Juara 3 Business Plan Competition</h3>
+                <p class="text-sm font-semibold text-sage mb-2">Hipmiptfest</p>
+                <p class="text-sm text-charcoal/70 leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-1"></i> STIE Mahardhika Surabaya
+                </p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white p-8 rounded-2xl border border-sage/10 card-hover transition-all duration-300 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-sage/10 text-sage text-xs font-bold px-4 py-2 rounded-bl-xl">2025</div>
+                <div class="w-12 h-12 bg-sage/10 rounded-xl flex items-center justify-center text-sage mb-6">
+                    <i class="fa-solid fa-medal"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Juara 2 Business Plan Competition</h3>
+                <p class="text-sm font-semibold text-sage mb-2">IE-BIZCOMP</p>
+                <p class="text-sm text-charcoal/70 leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-1"></i> Universitas Bojonegoro
+                </p>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="bg-white p-8 rounded-2xl border border-sage/10 card-hover transition-all duration-300 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-sage/10 text-sage text-xs font-bold px-4 py-2 rounded-bl-xl">2024</div>
+                <div class="w-12 h-12 bg-sage/10 rounded-xl flex items-center justify-center text-sage mb-6">
+                    <i class="fa-solid fa-paint-roller"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Juara 2 Poster Competition</h3>
+                <p class="text-sm font-semibold text-sage mb-2">Saniswara</p>
+                <p class="text-sm text-charcoal/70 leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-1"></i> Universitas Negeri Surabaya
+                </p>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="bg-white p-8 rounded-2xl border border-sage/10 card-hover transition-all duration-300 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-sage/10 text-sage text-xs font-bold px-4 py-2 rounded-bl-xl">2024</div>
+                <div class="w-12 h-12 bg-sage/10 rounded-xl flex items-center justify-center text-sage mb-6">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Silver Medal Olimpiade Sains</h3>
+                <p class="text-sm font-semibold text-sage mb-2">Bidang Soshum - Ekonomi</p>
+                <p class="text-sm text-charcoal/70 leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-1"></i> Universitas Airlangga
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center bg-charcoal text-cream rounded-[40px] p-12 md:p-20 relative overflow-hidden shadow-2xl">
+            <div class="relative z-10">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Let's Connect & Collaborate</h2>
+                <p class="text-cream/80 mb-10 text-lg">Tertarik untuk berkolaborasi dalam proyek bisnis atau mendiskusikan tantangan baru? Mari terhubung!</p>
+                
+                <div class="flex flex-wrap justify-center gap-6 md:gap-12">
+                    <a href="https://www.instagram.com/aadisetyo_?igsh=MXg0c3Fmc2l2cW9kMQ==" target="_blank" class="flex items-center gap-3 hover:text-sage transition-colors">
+                        <i class="fa-brands fa-instagram text-3xl"></i>
+                        <span class="font-medium text-lg">@aadisetyo_</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/adi-setyo-widyanto-36565530b" target="_blank" class="flex items-center gap-3 hover:text-sage transition-colors">
+                        <i class="fa-brands fa-linkedin text-3xl"></i>
+                        <span class="font-medium text-lg">Adi Setyo Widyanto</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Decorative circle -->
+            <div class="absolute -top-24 -right-24 w-64 h-64 bg-sage/20 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-sage/10 rounded-full blur-3xl"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-sage/10 text-center text-sm text-charcoal/50">
+        <p>&copy; <span id="year"></span> Adi Setyo Widyanto. Smart Accounting for a Smarter Future.</p>
+    </footer>
+
+    <script>
+        // Update year automatically
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+                nav.classList.remove('py-4');
+                nav.classList.add('py-2');
+            } else {
+                nav.classList.remove('shadow-sm');
+                nav.classList.add('py-4');
+                nav.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+</html>
